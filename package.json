@@ -1,0 +1,13 @@
+{
+  "name": "codealpha-event-registration-system",
+  "version": "1.0.0",
+  "description": "CodeAlpha Backend Internship - Task 2: Event Registration System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.1"
+  }
+}
